@@ -1,0 +1,46 @@
+[03-Dec-2025 08:01:24 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 98
+[03-Dec-2025 08:02:06 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 98
+[03-Dec-2025 08:02:49 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:91
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 91
+[03-Dec-2025 08:03:52 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 59
+[03-Dec-2025 08:06:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vphvgugq/public_html/text.php:39) in /home/vphvgugq/public_html/text.php on line 71
+[05-Dec-2025 12:11:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 36
+[05-Dec-2025 12:11:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 37
+[05-Dec-2025 12:12:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 36
+[05-Dec-2025 12:12:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 37
+[05-Dec-2025 12:12:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 36
+[05-Dec-2025 12:12:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 37
+[05-Dec-2025 12:12:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 42
+[05-Dec-2025 12:12:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 43
+[05-Dec-2025 12:13:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 36
+[05-Dec-2025 12:13:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa.php on line 37
+[05-Dec-2025 12:15:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 42
+[05-Dec-2025 12:15:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 43
+[05-Dec-2025 12:15:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 42
+[05-Dec-2025 12:15:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 43
+[05-Dec-2025 12:15:00 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 42
+[05-Dec-2025 12:15:00 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_drei.php on line 43
+[06-Dec-2025 20:37:34 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 98
+[07-Dec-2025 17:30:55 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_aidudi_drei.php on line 22
+[07-Dec-2025 17:30:55 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_aidudi_drei.php on line 23
+[07-Dec-2025 19:23:06 Asia/Kolkata] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_aidudi.php on line 22
+[07-Dec-2025 19:23:06 Asia/Kolkata] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, bool given in /home/vphvgugq/public_html/niyamitakelasa_aidudi.php on line 23
+[09-Dec-2025 11:17:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vphvgugq/public_html/text.php:39) in /home/vphvgugq/public_html/text.php on line 71
+[12-Dec-2025 19:12:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vphvgugq/public_html/text.php:39) in /home/vphvgugq/public_html/text.php on line 71
+[12-Dec-2025 19:36:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vphvgugq/public_html/text.php:39) in /home/vphvgugq/public_html/text.php on line 71
+[13-Dec-2025 05:50:45 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vphvgugq/public_html/text.php:39) in /home/vphvgugq/public_html/text.php on line 71
+[13-Dec-2025 13:20:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/vphvgugq/public_html/text.php:39) in /home/vphvgugq/public_html/text.php on line 71

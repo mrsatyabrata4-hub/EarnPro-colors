@@ -1,0 +1,12 @@
+[03-Dec-2025 08:11:39 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 98
+[03-Dec-2025 08:15:54 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 98
+[12-Dec-2025 19:42:23 UTC] PHP Fatal error:  Uncaught Error: Class "ZipArchive" not found in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php:98
+Stack trace:
+#0 {main}
+  thrown in /home/vphvgugq/public_html/professorworket/api/webapi/GetPlayingGuide.php on line 98
